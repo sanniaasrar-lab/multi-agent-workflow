@@ -1,0 +1,4 @@
+# No dependencies: the offline demo and tests use only the Python standard library.
+# Optional, only if you switch to the real frameworks:
+# langgraph>=0.2
+# openai>=1.0
